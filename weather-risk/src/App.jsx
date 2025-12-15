@@ -3,7 +3,7 @@ import { useEffect, useMemo, useState } from "react";
 
 /* Configuration */
 const LOOKAHEAD_HOURS = 3;
-const BACKEND_URL = "http://127.0.0.1:5000/predict"; // change if your backend is elsewhere
+const BACKEND_URL = "http://127.0.0.1:8000/predict"; // change if your backend is elsewhere
 
 export default function App() {
   const [query, setQuery] = useState("Bhubaneswar");
